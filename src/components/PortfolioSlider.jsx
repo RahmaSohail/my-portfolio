@@ -62,23 +62,23 @@ const PortfolioSlider = ({ projects }) => {
       {/* Navigation Arrows */}
       <div className="absolute top-1/2 -translate-y-1/2 left-4 md:left-20 z-40">
         <motion.button
-          whileHover={{ scale: 1.1, backgroundColor: 'rgba(255,255,255,0.1)' }}
+          whileHover={{ scale: 1.1, backgroundColor: 'rgba(212,175,55,0.1)' }}
           whileTap={{ scale: 0.9 }}
           onClick={handlePrev}
-          className="p-4 rounded-full border border-[#F8FAFC]/10 backdrop-blur-md hover:border-[#38BDF8]/50 transition-all duration-300"
+          className="p-4 rounded-full border border-[#E5E7EB]/10 backdrop-blur-md hover:border-[#D4AF37]/50 transition-all duration-300"
         >
-          <ChevronLeft size={24} className="text-[#F8FAFC]" />
+          <ChevronLeft size={24} className="text-[#E5E7EB] hover:text-[#D4AF37] transition-colors" />
         </motion.button>
       </div>
 
       <div className="absolute top-1/2 -translate-y-1/2 right-4 md:right-20 z-40">
         <motion.button
-          whileHover={{ scale: 1.1, backgroundColor: 'rgba(255,255,255,0.1)' }}
+          whileHover={{ scale: 1.1, backgroundColor: 'rgba(212,175,55,0.1)' }}
           whileTap={{ scale: 0.9 }}
           onClick={handleNext}
-          className="p-4 rounded-full border border-[#F8FAFC]/10 backdrop-blur-md hover:border-[#38BDF8]/50 transition-all duration-300"
+          className="p-4 rounded-full border border-[#E5E7EB]/10 backdrop-blur-md hover:border-[#D4AF37]/50 transition-all duration-300"
         >
-          <ChevronRight size={24} className="text-[#F8FAFC]" />
+          <ChevronRight size={24} className="text-[#E5E7EB] hover:text-[#D4AF37] transition-colors" />
         </motion.button>
       </div>
 
@@ -104,7 +104,7 @@ const PortfolioSlider = ({ projects }) => {
           <button
             key={i}
             onClick={() => setIndex(i + projects.length)}
-            className={`h-1.5 transition-all duration-500 rounded-full ${i === (index % projects.length) ? 'w-10 bg-[#38BDF8]' : 'w-2 bg-[#F8FAFC]/10'}`}
+            className={`h-1.5 transition-all duration-500 rounded-full ${i === (index % projects.length) ? 'w-10 bg-[#D4AF37]' : 'w-2 bg-[#E5E7EB]/10'}`}
           />
         ))}
       </div>

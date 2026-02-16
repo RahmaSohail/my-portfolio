@@ -47,16 +47,16 @@ const Portfolio = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
         >
-          <span className="text-[#38BDF8] text-xs font-black uppercase tracking-[0.4em]">Showcase</span>
+          <span className="text-[#D4AF37] text-xs font-black uppercase tracking-[0.4em]">Showcase</span>
         </motion.div>
         
         <motion.h2 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-4xl md:text-7xl font-black uppercase tracking-tighter text-[#F8FAFC] mb-2 text-center"
+          className="text-4xl md:text-7xl font-black uppercase tracking-tighter text-[#E5E7EB] mb-2 text-center"
         >
-          Latest <span className="bg-gradient-to-r from-[#38BDF8] via-[#8B5CF6] to-[#EC4899] text-transparent bg-clip-text animate-gradient-x">Portfolio</span>
+          Latest <span className="bg-gradient-to-r from-[#14B8A6] via-[#D4AF37] to-[#B87333] text-transparent bg-clip-text animate-gradient-x">Portfolio</span>
         </motion.h2>
       </div>
 
