@@ -36,12 +36,12 @@ const SkillsMarquee = () => {
         {loopedSkills.map((skill, i) => (
           <div 
             key={i} 
-            className="flex items-center gap-3 md:gap-4 group shrink-0 px-4 md:px-6 py-3 md:py-4 rounded-2xl bg-[#151515]/60 backdrop-blur-sm border border-[#14B8A6]/20 hover:border-[#D4AF37]/60 hover:bg-[#D4AF37]/10 hover:shadow-[0_0_20px_rgba(212,175,55,0.2)] transition-all duration-500 cursor-pointer"
+            className="flex items-center gap-3 md:gap-4 group shrink-0 px-4 md:px-6 py-3 md:py-4 rounded-2xl bg-[#1E293B]/40 backdrop-blur-sm border border-[#38BDF8]/20 hover:border-[#38BDF8]/60 hover:bg-[#38BDF8]/10 hover:shadow-[0_0_20px_rgba(56,189,248,0.3)] transition-all duration-500 cursor-pointer"
           >
-            <div className="text-[#14B8A6] group-hover:text-[#D4AF37] group-hover:drop-shadow-[0_0_8px_rgba(212,175,55,0.8)] transition-all duration-500 transform group-hover:scale-110 text-lg md:text-xl">
+            <div className="text-[#38BDF8] group-hover:text-[#38BDF8] group-hover:drop-shadow-[0_0_8px_rgba(56,189,248,0.8)] transition-all duration-500 transform group-hover:scale-110 text-lg md:text-xl">
               <skill.icon />
             </div>
-            <span className="text-[#E5E7EB]/80 text-xs md:text-sm font-bold uppercase tracking-wider group-hover:text-[#E5E7EB] group-hover:drop-shadow-[0_0_5px_rgba(229,231,235,0.5)] transition-all duration-500">
+            <span className="text-[#F8FAFC]/80 text-xs md:text-sm font-bold uppercase tracking-wider group-hover:text-[#F8FAFC] group-hover:drop-shadow-[0_0_5px_rgba(248,250,252,0.5)] transition-all duration-500">
               {skill.name}
             </span>
           </div>
@@ -61,13 +61,13 @@ const About = () => {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#14B8A6]/5 border border-[#14B8A6]/10 mb-8">
-            <span className="text-[#14B8A6] text-[9px] font-black uppercase tracking-[0.3em]">Developer Focus</span>
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#38BDF8]/5 border border-[#38BDF8]/10 mb-8">
+            <span className="text-[#38BDF8] text-[9px] font-black uppercase tracking-[0.3em]">Developer Focus</span>
           </div>
           
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black uppercase tracking-tighter text-[#E5E7EB] mb-8 leading-[1.15]">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-black uppercase tracking-tighter text-[#F8FAFC] mb-8 leading-[1.15]">
             Building modern web <br /> 
-            applications with the <span className="text-[#D4AF37]">MERN Stack.</span>
+            applications with the <span className="text-[#38BDF8]">MERN Stack.</span>
           </h2>
 
           <p className="text-[#F8FAFC]/70 text-base md:text-lg leading-relaxed max-w-2xl font-medium mb-4">

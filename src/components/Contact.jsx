@@ -119,9 +119,9 @@ const Contact = () => {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="inline-flex py-2 px-4 rounded-xl bg-[#14B8A6]/10 border border-[#14B8A6]/20 mb-4"
+          className="inline-flex py-2 px-4 rounded-xl bg-[#06B6D4]/10 border border-[#06B6D4]/20 mb-4"
         >
-          <span className="text-[#14B8A6] text-xs font-black uppercase tracking-[0.4em]">Get In Touch</span>
+          <span className="text-[#06B6D4] text-xs font-black uppercase tracking-[0.4em]">Get In Touch</span>
         </motion.div>
         
         <motion.h2 
@@ -131,7 +131,7 @@ const Contact = () => {
           transition={{ delay: 0.1 }}
           className="text-4xl md:text-6xl font-black uppercase tracking-tighter text-[#F8FAFC] mb-2"
         >
-          Let's Work <span className="bg-gradient-to-r from-[#14B8A6] via-[#D4AF37] to-[#B87333] text-transparent bg-clip-text animate-gradient-x">Together</span>
+          Let's Work <span className="bg-gradient-to-r from-[#38BDF8] via-[#8B5CF6] to-[#00FF9D] text-transparent bg-clip-text animate-gradient-x">Together</span>
         </motion.h2>
         
         <motion.p
@@ -165,13 +165,13 @@ const Contact = () => {
                 transition={{ delay: index * 0.1 }}
                 className="flex items-start gap-4 group"
               >
-                <div className="w-12 h-12 rounded-xl bg-[#151515]/40 border border-[#334155] flex items-center justify-center text-[#14B8A6] group-hover:border-[#14B8A6]/50 transition-all duration-300">
+                <div className="w-12 h-12 rounded-xl bg-[#1E293B]/40 border border-[#334155] flex items-center justify-center text-[#06B6D4] group-hover:border-[#06B6D4]/50 transition-all duration-300">
                   <item.icon size={20} />
                 </div>
                 <div>
                   <p className="text-xs font-bold uppercase tracking-wider text-[#64748B] mb-1">{item.label}</p>
                   {item.href ? (
-                    <a href={item.href} className="text-[#E5E7EB] hover:text-[#14B8A6] transition-colors duration-300">
+                    <a href={item.href} className="text-[#F8FAFC] hover:text-[#06B6D4] transition-colors duration-300">
                       {item.value}
                     </a>
                   ) : (
@@ -197,7 +197,7 @@ const Contact = () => {
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
                   whileHover={{ scale: 1.1, y: -5 }}
-                  className="w-12 h-12 rounded-xl bg-[#151515]/40 border border-[#334155] flex items-center justify-center text-[#94A3B8] hover:text-[#D4AF37] hover:border-[#D4AF37]/50 transition-all duration-300"
+                  className="w-12 h-12 rounded-xl bg-[#1E293B]/40 border border-[#334155] flex items-center justify-center text-[#94A3B8] hover:text-[#06B6D4] hover:border-[#06B6D4]/50 transition-all duration-300"
                   aria-label={social.label}
                 >
                   <social.icon size={20} />
@@ -227,7 +227,7 @@ const Contact = () => {
                   name="from_name"
                   value={formData.from_name}
                   onChange={handleChange}
-                  className={`w-full px-6 py-4 rounded-xl bg-[#151515]/40 border ${errors.from_name ? 'border-red-500' : 'border-[#334155]'} text-[#E5E7EB] placeholder-[#64748B] focus:outline-none focus:border-[#14B8A6] transition-all duration-300`}
+                  className={`w-full px-6 py-4 rounded-xl bg-[#1E293B]/40 border ${errors.from_name ? 'border-red-500' : 'border-[#334155]'} text-[#F8FAFC] placeholder-[#64748B] focus:outline-none focus:border-[#06B6D4] transition-all duration-300`}
                   placeholder="John Doe"
                 />
                 {errors.from_name && <p className="text-red-400 text-xs mt-2">{errors.from_name}</p>}
@@ -243,7 +243,7 @@ const Contact = () => {
                   name="from_email"
                   value={formData.from_email}
                   onChange={handleChange}
-                  className={`w-full px-6 py-4 rounded-xl bg-[#151515]/40 border ${errors.from_email ? 'border-red-500' : 'border-[#334155]'} text-[#E5E7EB] placeholder-[#64748B] focus:outline-none focus:border-[#14B8A6] transition-all duration-300`}
+                  className={`w-full px-6 py-4 rounded-xl bg-[#1E293B]/40 border ${errors.from_email ? 'border-red-500' : 'border-[#334155]'} text-[#F8FAFC] placeholder-[#64748B] focus:outline-none focus:border-[#06B6D4] transition-all duration-300`}
                   placeholder="john@example.com"
                 />
                 {errors.from_email && <p className="text-red-400 text-xs mt-2">{errors.from_email}</p>}
@@ -261,7 +261,7 @@ const Contact = () => {
                 name="subject"
                 value={formData.subject}
                 onChange={handleChange}
-                className={`w-full px-6 py-4 rounded-xl bg-[#151515]/40 border ${errors.subject ? 'border-red-500' : 'border-[#334155]'} text-[#E5E7EB] placeholder-[#64748B] focus:outline-none focus:border-[#14B8A6] transition-all duration-300`}
+                className={`w-full px-6 py-4 rounded-xl bg-[#1E293B]/40 border ${errors.subject ? 'border-red-500' : 'border-[#334155]'} text-[#F8FAFC] placeholder-[#64748B] focus:outline-none focus:border-[#06B6D4] transition-all duration-300`}
                 placeholder="Project Inquiry"
               />
               {errors.subject && <p className="text-red-400 text-xs mt-2">{errors.subject}</p>}
@@ -278,7 +278,7 @@ const Contact = () => {
                 value={formData.message}
                 onChange={handleChange}
                 rows="6"
-                className={`w-full px-6 py-4 rounded-xl bg-[#151515]/40 border ${errors.message ? 'border-red-500' : 'border-[#334155]'} text-[#E5E7EB] placeholder-[#64748B] focus:outline-none focus:border-[#14B8A6] transition-all duration-300 resize-none`}
+                className={`w-full px-6 py-4 rounded-xl bg-[#1E293B]/40 border ${errors.message ? 'border-red-500' : 'border-[#334155]'} text-[#F8FAFC] placeholder-[#64748B] focus:outline-none focus:border-[#06B6D4] transition-all duration-300 resize-none`}
                 placeholder="Tell me about your project..."
               />
               {errors.message && <p className="text-red-400 text-xs mt-2">{errors.message}</p>}
@@ -290,7 +290,7 @@ const Contact = () => {
               disabled={isSubmitting}
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="w-full md:w-auto px-10 py-5 rounded-xl bg-gradient-to-r from-[#D4AF37] to-[#B87333] text-[#0F172A] font-black uppercase text-xs tracking-[0.2em] shadow-[0_20px_40px_-10px_rgba(212,175,55,0.4)] hover:shadow-[0_20px_50px_-10px_rgba(184,115,51,0.5)] transition-all duration-300 flex items-center justify-center gap-3 disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full md:w-auto px-10 py-5 rounded-xl bg-[#06B6D4] text-[#0F172A] font-black uppercase text-xs tracking-[0.2em] shadow-[0_20px_40px_-10px_rgba(6,182,212,0.4)] hover:bg-[#0891B2] transition-all duration-300 flex items-center justify-center gap-3 disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>
