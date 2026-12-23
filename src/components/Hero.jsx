@@ -57,21 +57,9 @@ const Hero = () => {
                 <span className="relative z-10">Contact Me</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-[#8B5CF6] to-[#38BDF8] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </a>
-              <a href="#resume" className="px-10 py-5 rounded-2xl bg-[#F8FAFC]/5 border border-[#F8FAFC]/10 text-[#F8FAFC] font-black uppercase text-xs tracking-[0.2em] hover:bg-[#F8FAFC]/10 hover:border-[#F8FAFC]/30 transition-all duration-300 backdrop-blur-sm">
+              <a href="/resume.pdf" download="Rahma_Sohail_Resume.pdf" className="px-10 py-5 rounded-2xl bg-[#F8FAFC]/5 border border-[#F8FAFC]/10 text-[#F8FAFC] font-black uppercase text-xs tracking-[0.2em] hover:bg-[#F8FAFC]/10 hover:border-[#F8FAFC]/30 transition-all duration-300 backdrop-blur-sm">
                 Download Resume
               </a>
-            </div>
-            
-            <div className="mt-16 flex items-center gap-8">
-                <div className="flex flex-col group cursor-default">
-                    <span className="text-3xl font-black text-[#F8FAFC] group-hover:text-[#38BDF8] transition-colors duration-300">1+</span>
-                    <span className="text-[10px] uppercase tracking-widest text-[#F8FAFC]/60 font-bold group-hover:text-[#F8FAFC] transition-colors duration-300">Years Experience</span>
-                </div>
-                <div className="w-px h-10 bg-gradient-to-b from-[#38BDF8]/0 via-[#38BDF8]/50 to-[#38BDF8]/0" />
-                <div className="flex flex-col group cursor-default">
-                    <span className="text-3xl font-black text-[#F8FAFC] group-hover:text-[#8B5CF6] transition-colors duration-300">10+</span>
-                    <span className="text-[10px] uppercase tracking-widest text-[#F8FAFC]/60 font-bold group-hover:text-[#F8FAFC] transition-colors duration-300">Projects Done</span>
-                </div>
             </div>
           </motion.div>
         </div>
@@ -84,34 +72,38 @@ const Hero = () => {
             transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
             className="relative w-72 h-72 md:w-[450px] md:h-[450px]"
           >
-            {/* Vibrant Background Rings */}
+            {/* Glowing background rings */}
             <div className="absolute inset-0 rounded-full border-2 border-[#38BDF8]/30 scale-110 shadow-[0_0_30px_rgba(56,189,248,0.2)] animate-pulse" />
             <div className="absolute inset-0 rounded-full border-2 border-[#8B5CF6]/30 scale-125 shadow-[0_0_30px_rgba(139,92,246,0.2)] animate-pulse delay-75" />
-            
-            {/* Main Portrait Container */}
-            <div className="absolute inset-0 rounded-[4rem] md:rounded-[6rem] rotate-6 border border-[#F8FAFC]/20 overflow-hidden bg-[#1E293B]/60 backdrop-blur-xl shadow-2xl group transition-all duration-500 hover:rotate-3 hover:scale-105">
-               <div className="absolute inset-0 bg-gradient-to-br from-[#38BDF8]/20 via-transparent to-[#8B5CF6]/20 opacity-50 group-hover:opacity-100 transition-opacity duration-500" />
-               <div className="w-full h-full p-4">
-                  <div className="w-full h-full rounded-[3rem] md:rounded-[5rem] overflow-hidden bg-[#0F172A] border-4 border-[#1E293B] flex items-center justify-center relative shadow-inner">
-                     {/* IMAGE SPACE */}
-                     <div className="relative z-10 text-center">
-                        <span className="text-8xl font-black bg-gradient-to-br from-[#38BDF8] to-[#8B5CF6] text-transparent bg-clip-text mb-2 block drop-shadow-2xl">RS</span>
-                        <span className="text-[#F8FAFC]/60 font-bold uppercase tracking-widest text-xs">Professional<br/>Portrait</span>
-                     </div>
-                     
-                     {/* Dynamic Glow Effect behind initials */}
-                     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-gradient-to-r from-[#38BDF8] to-[#8B5CF6] rounded-full blur-[80px] opacity-40 group-hover:opacity-60 transition-opacity duration-500" />
-                     
-                     {/* You can replace the above div with your img tag later */}
-                     {/* <img src="/path-to-your-image.jpg" className="w-full h-full object-cover" /> */}
-                  </div>
-               </div>
 
+            {/* Main Portrait Container - Clean Minimalist Styling */}
+            <div className="absolute inset-0 rounded-[4rem] md:rounded-[6.5rem] p-[1.5px] bg-gradient-to-br from-[#38BDF8]/40 via-[#8B5CF6]/20 to-[#00FF9D]/40 shadow-[0_0_30px_rgba(56,189,248,0.12)] group transition-all duration-700 hover:shadow-[0_0_40px_rgba(56,189,248,0.18)] hover:scale-[1.01]">
+              
+              <div className="w-full h-full rounded-[3.95rem] md:rounded-[6.45rem] bg-[#0F172A] overflow-hidden relative p-3 md:p-6">
+                
+                <div className="relative w-full h-full rounded-[3rem] md:rounded-[5rem] overflow-hidden border border-[#F8FAFC]/3">
+                  {/* Subtle cool-tone layer */}
+                  <div className="absolute inset-0 bg-gradient-to-br from-[#38BDF8]/10 via-transparent to-[#8B5CF6]/10 opacity-30 z-10 pointer-events-none" />
+                  
+                  {/* Image Depth Shadow */}
+                  <div className="absolute inset-0 shadow-[inset_0_0_40px_rgba(0,0,0,0.5)] z-10 pointer-events-none" />
+
+                  {/* Portrait image */}
+                  <img
+                    src="/potrait.png"
+                    alt="Rahma Sohail - Professional Portrait"
+                    className="w-full h-full object-cover object-[center_12%] transition-transform duration-1000 scale-[1.1] group-hover:scale-[1.12]"
+                  />
+                </div>
+
+                {/* Bottom Glow Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-[#0F172A]/90 via-transparent to-transparent opacity-90 z-20 pointer-events-none" />
+              </div>
             </div>
 
             {/* Floating Skill Icons */}
-            <FloatingIcon icon="CSS" color="#68217a" className="-top-10 -left-10 md:-top-16 md:-left-16" delay={0.5} />
-            <FloatingIcon icon="JS" color="#f7df1e" className="top-20 -right-12 md:top-24 md:-right-20" delay={1} />
+            <FloatingIcon icon="CSS"   color="#68217a" className="-top-10 -left-10 md:-top-16 md:-left-16"   delay={0.5} />
+            <FloatingIcon icon="JS"   color="#f7df1e" className="top-20 -right-12 md:top-24 md:-right-20"    delay={1}   />
             <FloatingIcon icon="Node" color="#777bb4" className="bottom-12 -left-12 md:bottom-16 md:-left-24" delay={1.5} />
             <FloatingIcon icon="React" color="#61dbfb" className="-bottom-10 right-10 md:-bottom-16 md:right-24" delay={2} />
           </motion.div>
